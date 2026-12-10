@@ -1,1 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Booth — Film Archive</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
+  <!-- Header / Ticket Counter -->
+  <header class="ticket-header">
+    <div class="logo">TICKET BOOTH</div>
+    <nav>
+      <a href="#">Now Showing</a>
+      <a href="#">Coming Soon</a>
+      <a href="#">My Stubs</a>
+      <a href="#">Search</a>
+    </nav>
+  </header>
+
+  <!-- Main Board -->
+  <main>
+    <!-- Now Showing Section -->
+    <section class="board-section">
+      <div class="section-title">
+        <h2>NOW SHOWING</h2>
+        <div class="title-line"></div>
+      </div>
+
+      <div class="ticket-grid" id="now-showing">
+        <!-- Tickets will be inserted here by JS later -->
+        
+        <!-- Example static ticket (for testing) -->
+        <article class="ticket-card">
+          <div class="ticket-poster">
+            <img src="https://via.placeholder.com/300x450" alt="Movie Poster">
+          </div>
+          <div class="ticket-info">
+            <h3>Inception</h3>
+            <p class="meta">2010 · 148 min · Sci-Fi</p>
+            <div class="ticket-footer">
+              <span class="admit">ADMIT ONE</span>
+              <button class="collect-btn">Collect Stub</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duplicate a few more for testing layout -->
+        <article class="ticket-card">
+          <div class="ticket-poster">
+            <img src="https://via.placeholder.com/300x450" alt="Movie Poster">
+          </div>
+          <div class="ticket-info">
+            <h3>The Dark Knight</h3>
+            <p class="meta">2008 · 152 min · Action</p>
+            <div class="ticket-footer">
+              <span class="admit">ADMIT ONE</span>
+              <button class="collect-btn">Collect Stub</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="movie.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
